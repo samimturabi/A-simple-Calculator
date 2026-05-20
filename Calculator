@@ -1,0 +1,58 @@
+class operation:
+    def multiply(self,a,b):
+        return a * b
+    
+    def multiply2(self,a,b,c):
+        return a * b
+    
+
+    def division(self,a,b):
+        if  b == 0:
+            return "division not possible"
+        return a / b
+    
+
+    def addition(self,a,b):
+         return a + b
+    
+    def minus(self,a,b):
+    #    if b - a == 0 :
+        #  print("not possible")
+         return a - b
+  
+str1 = str(input("choose operation"))
+int1 = int(input("Enter the first number"))
+int2 = int(input("Enter the second number"))
+# int3 = int(input("enter the third number -optional-"))
+
+cal = operation()
+res1 = cal.division(int1,int2)
+res2 = cal.multiply(int1,int2)
+# res22 = cal.multiply2(int1,int2,int3)
+res3 = cal.addition(int1,int2)
+res4 = cal.minus(int1,int2)
+
+
+
+
+
+if str1 == "division": 
+         print("division",res1)
+
+# if str1 == "three":
+#     print("multiplication",res22)
+
+        
+elif str1 == "multiplication": 
+   print("multiplication",res2 )
+
+elif str1 == "addition":
+     print("addition",res3)
+
+elif str1 == "minus":
+     
+     print("minus",res4)
+    
+
+else:
+     print("invalid choice")
